@@ -18,6 +18,6 @@ Sede digital privada da Maison Dev: catálogo, decisões técnicas e processo co
 - [Catálogo](catalog/products.json)
 - [Política comercial](docs/comercial/politica.md)
 - [Hospedagem e arquitetura](docs/arquitetura/infraestrutura.md)
-- [MenuFácil — código e instalação](products/menufacil/README.md)
+- [MenuFácil — código e instalação](https://github.com/bezerramaison7-debug/MenuFacil)
 
-O MenuFácil está isolado em `products/menufacil/` temporariamente, pronto para migração a um repositório próprio quando criado. A pasta `portal/` reserva o futuro portal comercial. A Maison Dev não guarda dados de clientes, credenciais nem pagamentos neste Git.
+O MenuFácil tem repositório independente. A cópia local em products/menufacil é um arquivo histórico da versão 0.1.0. A pasta `portal/` reserva o futuro portal comercial. A Maison Dev não guarda dados de clientes, credenciais nem pagamentos neste Git.

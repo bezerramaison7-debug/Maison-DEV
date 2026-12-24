@@ -1,3 +1,5 @@
+> Versão histórica. Use [MenuFacil](https://github.com/bezerramaison7-debug/MenuFacil) para a versão atual e novas alterações.
+
 # MenuFácil — Maison Dev
 **MVP 0.1.0** | Cardápio digital estático e personalizável.
 

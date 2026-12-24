@@ -5,7 +5,7 @@
 | Produto | Responsável | Prioridade | Estado |
 |---|---|---|---|
 | Maison-DEV | Flocos | P0 | Fundação |
-| MenuFácil | Flocos | P0 | MVP validado em desktop; publicação comercial pendente |
+| MenuFácil | Flocos | P0 | Demonstração aprovada. Versão 0.2.0 em repositório independente. WhatsApp em teste. |
 | OrçaFácil | Claude | P0 | Desenvolvimento informado por Maison |
 | Barber Studio | Maison/Flocos | P0 | Produto existente; continuar divulgação autorizada |
 | LocaControl | Maison/Claude | P1 | Produto existente; proposta piloto |

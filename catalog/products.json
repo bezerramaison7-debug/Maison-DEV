@@ -1,6 +1,6 @@
 [
   {"id":"barber-studio","name":"Barber Studio","owner":"Flocos","type":"site","priceCents":16990,"maintenanceCents":3900,"status":"existing","demoUrl":null},
-  {"id":"menufacil","name":"MenuFácil","owner":"Flocos","type":"site","priceCents":14990,"maintenanceCents":3900,"status":"mvp","sourcePath":"products/menufacil","demoUrl":null},
+  {"id":"menufacil","name":"MenuFácil","owner":"Flocos","type":"site","priceCents":14990,"maintenanceCents":3900,"status":"approved-demo","repository":"https://github.com/bezerramaison7-debug/MenuFacil","version":"0.2.0","demoUrl":null},
   {"id":"vitrinezap","name":"VitrineZap","owner":"Flocos","type":"site","priceCents":16990,"maintenanceCents":3900,"status":"planned","demoUrl":null},
   {"id":"site-express","name":"Site Express","owner":"Flocos","type":"site","priceCents":14990,"maintenanceCents":3900,"status":"planned","demoUrl":null},
   {"id":"orcafacil","name":"OrçaFácil","owner":"Claude","type":"desktop","priceCents":14990,"status":"development","demoUrl":null},
