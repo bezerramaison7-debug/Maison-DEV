@@ -1,12 +1,12 @@
 # Portal Maison DEV
 
-[Prévia privada](https://maison-dev.bezerramaison7.chatgpt.site) com MenuFácil, VitrineZap e Site Express. O OrçaFácil está em ajustes e não aparece no formulário. A opção personalizada não tem preço fixo.
+[Prévia privada](https://maison-dev.bezerramaison7.chatgpt.site) com MenuFácil, VitrineZap e Site Express. O [OrçaFácil 1.0.2](https://maison-dev.bezerramaison7.chatgpt.site/#orcafacil) tem três telas, PDF de demonstração e formulário sem mensalidade. As imagens e o PDF vêm do commit ab62978 do OrçaFácil. A opção personalizada não tem preço fixo.
 
 ## Execução na raiz do repositório
 
 - Execute `node portal/build.cjs` após editar catalog/products.json. Apenas os campos de exibição dos projetos approved-demo entram em catalog.js. Cadastre imagem, descrição e endereço de cada novo modelo em app.js e atualize o teste da lista.
 - Execute `node --test portal/test.cjs` e `python3 -m http.server 8080 --directory portal/dist`. Acesse http://localhost:8080.
-- Teste a escolha dos três modelos, valores com e sem manutenção, projeto personalizado, revisão, edição e cópia. Valide Tab, Enter e Escape e confira a tela em 360 px.
+- Teste a escolha dos quatro produtos, valores com e sem manutenção, projeto personalizado, revisão, edição e cópia. Valide Tab, Enter e Escape e confira a tela em 360 px.
 - Publique somente portal/dist em hospedagem estática HTTPS. As capas foram adaptadas das imagens das três demonstrações da Maison DEV.
 
 ## Antes da divulgação

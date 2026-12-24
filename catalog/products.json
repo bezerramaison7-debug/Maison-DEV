@@ -3,7 +3,7 @@
   {"id":"menufacil","name":"MenuFácil","owner":"Flocos","type":"site","priceCents":14990,"maintenanceCents":3900,"status":"approved-demo","repository":"https://github.com/bezerramaison7-debug/MenuFacil","version":"0.2.0","demoUrl":null},
   {"id":"vitrinezap","name":"VitrineZap","owner":"Flocos","type":"site","priceCents":16990,"maintenanceCents":3900,"status":"approved-demo","demoUrl":null,"repository":"https://github.com/bezerramaison7-debug/VitrineZap","version":"0.1.0"},
   {"id":"site-express","name":"Site Express","owner":"Flocos","type":"site","priceCents":14990,"maintenanceCents":3900,"status":"approved-demo","demoUrl":null,"repository":"https://github.com/bezerramaison7-debug/Site-Express","version":"0.1.0"},
-  {"id":"orcafacil","name":"OrçaFácil","owner":"Claude","type":"desktop","priceCents":14990,"status":"development","demoUrl":null},
+  {"id":"orcafacil","name":"OrçaFácil","owner":"Claude","type":"desktop","priceCents":14990,"status":"approved-demo","demoUrl":null,"version":"1.0.2","repository":"https://github.com/bezerramaison7-debug/OrcaFacil"},
   {"id":"assistcontrol","name":"AssistControl","owner":"Claude","type":"desktop","priceCents":29990,"status":"planned","demoUrl":null},
   {"id":"fiadocontrol","name":"FiadoControl","owner":"Claude","type":"desktop","priceCents":12990,"status":"planned","demoUrl":null},
   {"id":"locacontrol","name":"LocaControl","owner":"Claude","type":"desktop","priceCents":null,"status":"existing","demoUrl":null},

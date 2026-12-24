@@ -80,3 +80,14 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#f2f5ff;
 @media(max-width:950px){.links{gap:16px}.split{grid-template-columns:48% 52%}h1{font-size:5.9vw}#list,.steps{gap:16px}.actions{gap:10px}}
 @media(max-width:760px){.links{display:none}.split,#list,.steps{grid-template-columns:1fr}.split{padding:42px 0 30px;gap:30px}.art{width:min(98%,490px);margin:auto}.pitch p{margin:17px 0 22px}h1{font-size:clamp(42px,11vw,62px)}nav{height:68px}nav button{padding:12px;font-size:13px;gap:5px}.logo{font-size:20px}.logo svg{width:26px;margin-right:5px}.block{padding:46px 0}#list{gap:40px}small{font-size:10px}.steps p{margin:6px 0 10px}dialog{padding:23px}.actions{gap:20px}footer{font-size:12px}}
 @media(max-width:360px){nav button span{display:none}.logo{font-size:18px}.logo svg{width:21px}.actions{gap:10px}}
+article{scroll-margin-top:24px}
+.software{margin-top:56px;padding:40px 0 0;border-top:1px solid #d6dded;display:grid;grid-template-columns:2fr 3fr;gap:5%;align-items:center}
+.software h3{font-size:42px}
+.software .note{font-size:14px;margin-top:22px}
+.showcase{background:#f1f4ff;padding:20px;border-radius:18px}
+.showcase img{display:block;aspect-ratio:1.66;object-fit:contain;background:white;border-radius:6px}
+.screens{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.screens button{font-size:14px;padding:11px 14px}
+.screens button[aria-pressed=false]{color:#213987;background:white}
+#caption{margin:14px 0 5px;font-size:15px}
+@media(max-width:840px){.software{grid-template-columns:1fr;gap:8px}.showcase{padding:12px}.screens button{font-size:13px;padding:12px 9px}}

@@ -12,9 +12,15 @@ const picker = $('#product'), modal = $('dialog'), form = $('form'), support = $
 const brief = $('#brief'), business = $('#business'), review = $('#review')
 const selected = () => catalog.find(p=>p.id===picker.value)
 for(const p of catalog){
+  if(p.id==='orcafacil'){
+    $('#desktopPrice').textContent='A partir de '+money(p.priceCents)
+    picker.add(new Option(p.name,p.id))
+    continue
+  }
   if(!Object.hasOwn(models,p.id)) continue
   const [image,desc,slug] = models[p.id]
   const card = document.createElement('article')
+  card.id=p.id
   card.innerHTML = '<img alt=""><h3></h3><p></p><div></div><div class="actions"><a target="_blank" rel="noopener noreferrer">Ver demo ↗</a><button>Solicitar</button></div>'
   card.querySelector('img').src = image+'.webp'
   card.querySelector('h3').textContent = p.name
@@ -32,9 +38,17 @@ for(const p of catalog){
 }
 picker.add(new Option('Projeto personalizado','custom'))
 if(live) $('#notice').textContent='Revise antes de abrir o WhatsApp. O envio é feito por você.'
+const examples={
+  orcafacil:'Ex. Quero criar orçamentos de pintura no Windows 11.',
+  menufacil:'Ex. Um cardápio para 15 produtos com retirada no balcão.',
+  vitrinezap:'Ex. Uma loja com 12 peças e opções de tamanho.',
+  'site-express':'Ex. Quero mostrar serviços e horários do meu estúdio.'
+}
 function update(){
   const p=selected()
   $('#optional').hidden=!p?.maintenanceCents
+  if(!p?.maintenanceCents) support.checked=false
+  brief.placeholder=examples[picker.value] || 'Descreva seu projeto e como ele deve funcionar.'
   $('#cost').textContent = !p ? 'Valor sob orçamento.' :
     'Pagamento único a partir de '+money(p.priceCents)+(support.checked?' + '+money(p.maintenanceCents)+'/mês de manutenção.':'. Sem mensalidade.')
 }
@@ -89,4 +103,20 @@ $('#copy').onclick=async()=>{
     getSelection().addRange(range)
     $('[role=status]').textContent='Use a opção Copiar no texto selecionado.'
   }
+}
+const screens=[
+  ['editor','Editor do OrçaFácil com três itens e total de R$ 4.158,38','Confira os itens e descontos antes de gerar o PDF.'],
+  ['historico','Histórico de orçamentos com valores, validade e situação','Pesquise por cliente, número ou item e acompanhe as aprovações.'],
+  ['confirmar','Confirmação manual do envio com opções Ainda não e Sim, já enviei','O orçamento só muda para enviado depois da sua confirmação.']
+]
+const switches=document.querySelectorAll('.screens button')
+switches.forEach((button,i)=>button.onclick=()=>{
+  const [file,alt,caption]=screens[i]
+  switches.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+  $('#zoom img').alt=alt
+  $('#zoom img').src=$('#zoom').href=$('#expand').href=file+'.webp'
+  $('#caption').textContent=caption
+})
+if(catalog.some(item=>'#'+item.id===location.hash)){
+  document.getElementById(location.hash.slice(1))?.scrollIntoView()
 }

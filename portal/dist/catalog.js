@@ -16,5 +16,10 @@ const catalog = [
     "name": "Site Express",
     "priceCents": 14990,
     "maintenanceCents": 3900
+  },
+  {
+    "id": "orcafacil",
+    "name": "OrçaFácil",
+    "priceCents": 14990
   }
 ];
