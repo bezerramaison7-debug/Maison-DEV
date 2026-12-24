@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f5ef">
+<meta name="description" content="Cardápio digital com pedidos por WhatsApp.">
+<title>MenuFácil — cardápio digital</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="qr.js" defer></script>
+<script src="menu.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#menu">Ir ao cardápio</a>
+<header class="header">
+ <div class="header-inner">
+  <a class="brand" href="#" aria-label="Início"><span class="logo" id="initials">B&P</span><span><strong id="brand">Brasa &amp; Pão</strong><small>Cardápio digital</small></span></a>
+  <div class="header-actions"><button id="share" class="icon-button" type="button" aria-label="Compartilhar cardápio">Compartilhar</button><button id="cartToggle" class="bag-button" type="button" aria-label="Abrir sacola">Sacola <span id="cartCount">0</span></button></div>
+ </div>
+</header>
+<main class="page">
+ <div id="demoNotice" class="demo-notice" role="status">Demonstração MenuFácil · estabelecimento e valores fictícios. Nenhum pedido real será enviado.</div>
+ <section class="hero" aria-labelledby="headline">
+  <div class="hero-copy">
+   <p class="eyebrow" id="eyebrow">DA BRASA PARA SUA MESA</p>
+   <h1 id="headline">Hambúrguer artesanal, feito na brasa.</h1>
+   <p id="intro">Escolha seus favoritos, monte o pedido e envie direto pelo WhatsApp.</p>
+   <a class="hero-link" href="#menu">Explorar cardápio</a>
+  </div>
+  <div id="heroPhoto" class="hero-photo food-photo p0" role="img" aria-label="Hambúrguer artesanal com cheddar"></div>
+ </section>
+ <div class="workspace">
+  <section id="menu" class="menu" aria-labelledby="menuHeading">
+   <div class="menu-heading"><div><h2 id="menuHeading">Nosso cardápio</h2><p id="resultCount">6 opções</p></div><label class="search"><span class="sr-only">Buscar item</span><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Buscar no cardápio" autocomplete="off"></label></div>
+   <nav id="categoryList" class="categories" aria-label="Categorias"></nav>
+   <div id="productList" class="products" aria-live="polite"></div>
+  </section>
+  <aside id="cart" class="cart" aria-label="Sacola">
+   <div class="cart-heading"><div><h2>Sua sacola</h2><small id="cartSubtitle">Seu pedido começa aqui</small></div><button class="icon-button clear" id="clearCart" type="button">Limpar</button></div>
+   <div id="cartLines" class="cart-lines"></div>
+   <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">R$ 0,00</strong></div><p class="muted">Taxa de entrega, quando aplicável, será informada no pedido.</p><button id="checkout" class="primary" type="button" disabled>Revisar pedido</button></div>
+  </aside>
+ </div>
+ <footer><span>Cardápio digital <strong>MenuFácil</strong> · Maison Dev</span><span>Pedido sujeito à confirmação do estabelecimento.</span></footer>
+</main>
+<button id="mobileCart" class="mobile-cart" type="button"><span>Ver sacola · <span id="mobileCount">0</span> itens</span><strong id="mobileTotal">R$ 0,00</strong></button>
+<dialog id="checkoutDialog" aria-labelledby="checkoutTitle">
+ <div class="dialog-head"><div><h2 id="checkoutTitle">Revisar pedido</h2><p>Confirme as informações antes de continuar.</p></div><button class="close" type="button" data-close aria-label="Fechar">×</button></div>
+ <form id="orderForm">
+  <label>Nome <input name="customer" maxlength="80" placeholder="Seu nome" autocomplete="given-name"></label>
+  <label>Como deseja receber? <select name="fulfillment" id="fulfillment"></select></label>
+  <label id="addressLabel" hidden>Endereço para entrega <textarea name="address" maxlength="250" rows="2" placeholder="Rua, número, bairro e complemento"></textarea></label>
+  <label>Forma de pagamento <select name="payment" id="payment"></select></label>
+  <label>Observações (opcional) <textarea name="notes" maxlength="300" rows="2" placeholder="Ex.: sem picles"></textarea></label>
+  <div class="review-total"><span>Subtotal do pedido</span><strong id="reviewTotal"></strong></div>
+  <p id="deliveryNote" class="muted"></p>
+  <button class="primary" type="submit" id="sendOrder">Revisar mensagem</button>
+ </form>
+ <section id="messageSection" hidden><h3>Mensagem do pedido</h3><textarea id="message" rows="8" readonly aria-label="Mensagem pronta"></textarea><p class="muted" id="messageNotice"></p><div class="message-actions"><button id="copyOrder" class="secondary" type="button">Copiar mensagem</button><a id="whatsappLink" class="primary" target="_blank" rel="noopener noreferrer" hidden>Abrir WhatsApp</a></div><p id="copyStatus" role="status"></p></section>
+</dialog>
+<dialog id="shareDialog" aria-labelledby="shareTitle">
+ <div class="dialog-head"><div><h2 id="shareTitle">Compartilhar cardápio</h2><p>Use o QR Code ou copie o endereço.</p></div><button class="close" type="button" data-close aria-label="Fechar">×</button></div>
+ <div class="qr-wrap"><canvas id="qrCanvas" width="240" height="240" aria-label="QR Code do cardápio"></canvas></div>
+ <label>Endereço<input id="shareUrl" readonly></label><p id="shareNote" class="muted"></p><button class="primary" id="copyLink" type="button">Copiar endereço</button><p id="shareStatus" role="status"></p>
+</dialog>
+<noscript>Ative o JavaScript para visualizar o cardápio e montar seu pedido.</noscript>
+</body>
+</html>

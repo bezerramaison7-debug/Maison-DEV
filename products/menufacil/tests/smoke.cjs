@@ -1,0 +1,83 @@
+const { chromium }=require("playwright");
+const assert=require("node:assert/strict");
+const http=require("node:http");
+const fs=require("node:fs");
+const path=require("node:path");
+const root=path.join(__dirname,"../public");
+const server=http.createServer((req,res)=>{
+  const file=path.join(root, new URL(req.url,"http://localhost").pathname==="/"?"/index.html":new URL(req.url,"http://localhost").pathname);
+  if(!file.startsWith(root+path.sep)||!fs.existsSync(file)){res.writeHead(404);return res.end();}
+  const types={".html":"text/html; charset=utf-8",".js":"application/javascript; charset=utf-8",".css":"text/css; charset=utf-8",".jpg":"image/jpeg"};
+  res.writeHead(200,{"Content-Type":types[path.extname(file)]||"application/octet-stream"});fs.createReadStream(file).pipe(res);
+});
+(async()=>{
+ await new Promise(r=>server.listen(0,"127.0.0.1",r)); const url="http://127.0.0.1:"+server.address().port;
+ let browser;
+ try{
+  browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined,args:["--no-sandbox"]});
+  const page=await browser.newPage({viewport:{width:1280,height:900}});
+  const errors=[];page.on("pageerror",e=>errors.push(e.message));
+  const photo=page.waitForResponse(r=>r.url().endsWith("food-grid.jpg")&&r.status()===200);
+  await page.goto(url);await photo;
+  assert.equal(await page.locator(".product").count(),6);
+  assert.equal(await page.locator("#checkout").isDisabled(),true);
+  console.log("PASS — carregamento e 6 itens / sacola vazia");
+  if(process.env.SCREENSHOT_DIR)await page.screenshot({path:path.join(process.env.SCREENSHOT_DIR,"menufacil-desktop.png"),fullPage:true});
+  await page.getByRole("button",{name:"Bebidas",exact:true}).click();
+  assert.equal(await page.locator(".product").count(),1);
+  await page.getByRole("button",{name:"Todos",exact:true}).click();
+  await page.locator("#search").fill("hambúrguer");
+  assert.equal(await page.locator(".product").count(),0);
+  await page.locator("#search").fill("frango");
+  assert.equal(await page.locator(".product").count(),1);
+  await page.locator("#search").fill("");
+  await page.getByRole("button",{name:"Adicionar Smash da Casa"}).click();
+  await page.getByRole("button",{name:"Adicionar Batata crocante"}).click();
+  assert.match(await page.locator("#subtotal").innerText(),/44,80/);
+  await page.getByRole("button",{name:"Aumentar Smash da Casa"}).click();
+  assert.match(await page.locator("#subtotal").innerText(),/73,70/);
+  await page.reload();
+  assert.match(await page.locator("#subtotal").innerText(),/73,70/);
+  await page.getByRole("button",{name:"Diminuir Smash da Casa"}).click();
+  assert.match(await page.locator("#subtotal").innerText(),/44,80/);
+  console.log("PASS — filtros, busca, soma, alteração de quantidades e persistência");
+  await page.locator("#checkout").click();
+  await page.locator("#fulfillment").selectOption("Entrega");
+  assert.equal(await page.locator("#addressLabel").isVisible(),true);
+  await page.locator("[name=address]").fill("Rua fictícia, 123");
+  await page.locator("[name=customer]").fill("Cliente teste");
+  await page.locator("[name=notes]").fill("Sem picles");
+  await page.locator("#sendOrder").click();
+  const msg=await page.locator("#message").inputValue();
+  assert.match(msg,/44,80/);assert.match(msg,/Rua fictícia/);assert.match(msg,/Sem picles/);
+  assert.equal(await page.locator("#whatsappLink").isHidden(),true);
+  await page.locator("#checkoutDialog [data-close]").click();
+  assert.equal(await page.locator("[name=customer]").inputValue(),"");
+  console.log("PASS — pedido de entrega, revisão, proteção em modo demo e limpeza dos dados");
+  await page.locator("#share").click();
+  assert.equal(await page.locator("#qrCanvas").isVisible(),true);
+  const dark=await page.locator("#qrCanvas").evaluate(canvas=>{const a=canvas.getContext("2d").getImageData(0,0,240,240).data;let n=0;for(let i=0;i<a.length;i+=4)if(a[i]===0 && a[i+3]===255)n++;return n;});
+  assert.ok(dark>1000);
+  assert.match(await page.locator("#shareUrl").inputValue(),/^http:\/\/127\.0\.0\.1/);
+  if(process.env.SCREENSHOT_DIR)await page.locator("#qrCanvas").screenshot({path:path.join(process.env.SCREENSHOT_DIR,"qr.png")});
+  await page.locator("#shareDialog [data-close]").click();
+  console.log("PASS — QR Code local renderizado");
+  await page.locator("#clearCart").click();assert.equal(await page.locator("#checkout").isDisabled(),true);
+  await page.setViewportSize({width:390,height:844});await page.reload();
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  if(process.env.SCREENSHOT_DIR)await page.screenshot({path:path.join(process.env.SCREENSHOT_DIR,"menufacil-mobile.png"),fullPage:true});
+  await page.getByRole("button",{name:"Adicionar Smash da Casa"}).click();assert.equal(await page.locator("#mobileCart").isVisible(),true);
+  console.log("PASS — viewport móvel, sacola flutuante e limpeza");
+  assert.deepEqual(errors,[]);
+  // Verifica URL no modo real por interceptação local, sem enviar mensagem.
+  const live=await browser.newPage();await live.route("**/config.js",route=>{
+    const code=fs.readFileSync(path.join(root,"config.js"),"utf8").replace("demo: true","demo: false").replace('whatsapp: ""','whatsapp: "5500000000000"');
+    route.fulfill({contentType:"application/javascript",body:code});
+  });
+  await live.goto(url);await live.getByRole("button",{name:"Adicionar Smash da Casa"}).click();
+  await live.locator("#checkout").click();await live.locator("#sendOrder").click();
+  assert.match(await live.locator("#whatsappLink").getAttribute("href"),/^https:\/\/wa\.me\/5500000000000\?text=/);
+  assert.equal(await live.locator("#whatsappLink").isVisible(),true);
+  console.log("PASS — link WhatsApp em configuração real simulada (não enviado)");
+ }finally{if(browser)await browser.close();server.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

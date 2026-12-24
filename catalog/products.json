@@ -1,0 +1,11 @@
+[
+  {"id":"barber-studio","name":"Barber Studio","owner":"Flocos","type":"site","priceCents":16990,"maintenanceCents":3900,"status":"existing","demoUrl":null},
+  {"id":"menufacil","name":"MenuFácil","owner":"Flocos","type":"site","priceCents":14990,"maintenanceCents":3900,"status":"mvp","sourcePath":"products/menufacil","demoUrl":null},
+  {"id":"vitrinezap","name":"VitrineZap","owner":"Flocos","type":"site","priceCents":16990,"maintenanceCents":3900,"status":"planned","demoUrl":null},
+  {"id":"site-express","name":"Site Express","owner":"Flocos","type":"site","priceCents":14990,"maintenanceCents":3900,"status":"planned","demoUrl":null},
+  {"id":"orcafacil","name":"OrçaFácil","owner":"Claude","type":"desktop","priceCents":14990,"status":"development","demoUrl":null},
+  {"id":"assistcontrol","name":"AssistControl","owner":"Claude","type":"desktop","priceCents":29990,"status":"planned","demoUrl":null},
+  {"id":"fiadocontrol","name":"FiadoControl","owner":"Claude","type":"desktop","priceCents":12990,"status":"planned","demoUrl":null},
+  {"id":"locacontrol","name":"LocaControl","owner":"Claude","type":"desktop","priceCents":null,"status":"existing","demoUrl":null},
+  {"id":"autooffice","name":"AutoOffice","owner":"Claude","type":"service","priceCents":null,"status":"planned","demoUrl":null}
+]
