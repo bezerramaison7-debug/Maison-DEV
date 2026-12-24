@@ -9,7 +9,8 @@
 | OrçaFácil | Claude | P0 | Desenvolvimento informado por Maison |
 | Barber Studio | Maison/Flocos | P0 | Produto existente; continuar divulgação autorizada |
 | LocaControl | Maison/Claude | P1 | Produto existente; proposta piloto |
-| VitrineZap / Site Express | Flocos | P1 | Backlog |
+| [VitrineZap](https://github.com/bezerramaison7-debug/VitrineZap) | Flocos | P1 | [Demonstração privada](https://vitrinezap-maison-dev.bezerramaison7.chatgpt.site) em avaliação, sem envio real |
+| Site Express | Flocos | P1 | Backlog |
 | AssistControl / FiadoControl / AutoOffice | Claude | P1 | Backlog |
 | Portal comercial | Flocos | P1 | Após demonstrações verificadas |
 
