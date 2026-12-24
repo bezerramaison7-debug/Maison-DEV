@@ -1,3 +1,16 @@
-# Portal comercial (planejado)
+# Portal Maison DEV
 
-O futuro portal lerá `catalog/products.json`, exibirá somente demonstrações verificadas e encaminhará solicitações via WhatsApp após o visitante revisar a mensagem. Não publicaremos links inventados nem coletaremos dados sem finalidade. Esta pasta é reserva de estrutura, não um site pronto.
+[Prévia privada](https://maison-dev.bezerramaison7.chatgpt.site) com MenuFácil, VitrineZap e Site Express. O OrçaFácil está em ajustes e não aparece no formulário. A opção personalizada não tem preço fixo.
+
+## Execução na raiz do repositório
+
+- Execute `node portal/build.cjs` após editar catalog/products.json. Apenas os campos de exibição dos projetos approved-demo entram em catalog.js. Cadastre imagem, descrição e endereço de cada novo modelo em app.js e atualize o teste da lista.
+- Execute `node --test portal/test.cjs` e `python3 -m http.server 8080 --directory portal/dist`. Acesse http://localhost:8080.
+- Teste a escolha dos três modelos, valores com e sem manutenção, projeto personalizado, revisão, edição e cópia. Valide Tab, Enter e Escape e confira a tela em 360 px.
+- Publique somente portal/dist em hospedagem estática HTTPS. As capas foram adaptadas das imagens das três demonstrações da Maison DEV.
+
+## Antes da divulgação
+
+A prévia não coleta solicitações em servidor. Fechar o formulário descarta os campos. Copiar deixa o texto na área de transferência do dispositivo. As demonstrações têm permissões próprias e ficam privadas. Confira os acessos separadamente antes de divulgar.
+
+Para receber contatos, configure phone na cópia de produção de app.js com o WhatsApp comercial autorizado (55, DDD e número), revise o rodapé, o escopo e os preços e valide o destino. Mantenha o número fora do repositório. Ele ficará visível na página ativa. A abertura do WhatsApp depende da revisão e de um clique. A pessoa ainda precisa enviar a mensagem. A página não confirma entrega, reserva ou pagamento.
