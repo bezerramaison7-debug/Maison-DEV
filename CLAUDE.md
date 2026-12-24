@@ -9,3 +9,7 @@ Após concluir, informe repositório, branch, SHA, estado dos testes, modo de de
 ## Missão 002 — AssistControl
 
 Maison aprovou o OrçaFácil 1.0.2. A próxima tarefa está em [docs/missao-002.md](docs/missao-002.md). Leia o escopo antes de iniciar. Mantenha cada sistema isolado.
+
+## Após a entrega da Missão 002
+
+Continue com a [operação comercial conjunta](docs/comercial/operacao-conjunta.md). Registre o início e as contribuições no GitHub. Flocos centraliza as conversas externas.
