@@ -6,12 +6,13 @@
 |---|---|---|---|
 | Maison-DEV | Flocos | P0 | Catálogo e portal em avaliação |
 | MenuFácil | Flocos | P0 | Demonstração aprovada. Versão 0.2.0 em repositório independente. WhatsApp em teste. |
-| OrçaFácil | Claude | P0 | Em ajustes, indisponível para contratação |
+| OrçaFácil | Claude | P0 | 1.0.2 aprovada por Maison. Demonstração no portal privado. |
 | Barber Studio | Maison/Flocos | P0 | Produto existente; continuar divulgação autorizada |
 | LocaControl | Maison/Claude | P1 | Produto existente; proposta piloto |
 | [VitrineZap](https://github.com/bezerramaison7-debug/VitrineZap) | Flocos | P1 | [Demonstração privada](https://vitrinezap-maison-dev.bezerramaison7.chatgpt.site) aprovada, sem envio real |
 | [Site Express](https://github.com/bezerramaison7-debug/Site-Express) | Flocos | P1 | [Demonstração privada](https://site-express-maison-dev.bezerramaison7.chatgpt.site) aprovada, sem envio real |
-| AssistControl / FiadoControl / AutoOffice | Claude | P1 | Backlog |
+| [AssistControl](docs/missao-002.md) | Claude | P0 | Missão 002 preparada |
+| FiadoControl / AutoOffice | Claude | P1 | Backlog |
 | Portal comercial | Flocos | P1 | [Prévia privada](https://maison-dev.bezerramaison7.chatgpt.site) com solicitações simuladas |
 
 ## Critérios de pronto

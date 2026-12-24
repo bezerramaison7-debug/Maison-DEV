@@ -5,3 +5,7 @@ Leia e siga integralmente [AGENTS.md](AGENTS.md). Consulte [ROADMAP.md](ROADMAP.
 Missão 001: OrçaFácil, independente do repositório central, com funcionamento local no Windows, cadastro, orçamento, PDF, backup/restauração e testes. Sem dependência de serviço pago ou infraestrutura externa. Não alterar MenuFácil. Apresente evidência de testes e release, sem dados de clientes reais.
 
 Após concluir, informe repositório, branch, SHA, estado dos testes, modo de demonstração e limitações. Somente então atualizar catálogo mediante coordenação.
+
+## Missão 002 — AssistControl
+
+Maison aprovou o OrçaFácil 1.0.2. A próxima tarefa está em [docs/missao-002.md](docs/missao-002.md). Leia o escopo antes de iniciar. Mantenha cada sistema isolado.
