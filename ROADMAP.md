@@ -11,6 +11,7 @@
 | LocaControl | Maison/Claude | P1 | Produto existente; proposta piloto |
 | [VitrineZap](https://github.com/bezerramaison7-debug/VitrineZap) | Flocos | P1 | [Demonstração privada](https://vitrinezap-maison-dev.bezerramaison7.chatgpt.site) aprovada, sem envio real |
 | [Site Express](https://github.com/bezerramaison7-debug/Site-Express) | Flocos | P1 | [Demonstração privada](https://site-express-maison-dev.bezerramaison7.chatgpt.site) aprovada, sem envio real |
+| [Landing Pages](landing/) | Flocos | P1 | [Comparativo privado](https://maison-landing-pages.bezerramaison7.chatgpt.site) com três planos em avaliação. Preços propostos. |
 | [AssistControl](docs/missao-002.md) | Claude | P0 | Missão 002 preparada |
 | FiadoControl / AutoOffice | Claude | P1 | Backlog |
 | Portal comercial | Flocos | P1 | [Prévia privada](https://maison-dev.bezerramaison7.chatgpt.site) com solicitações simuladas |

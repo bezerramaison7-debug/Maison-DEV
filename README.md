@@ -13,6 +13,7 @@ Sede digital privada da Maison Dev: catálogo, decisões técnicas e processo co
 | Claude Code | Sistemas locais, automações, testes, distribuição |
 
 ## Comece aqui
+- [Landing Pages](landing/) · [Prévia privada dos três planos](https://maison-landing-pages.bezerramaison7.chatgpt.site)
 - [Regras dos agentes](AGENTS.md) e [Claude](CLAUDE.md)
 - [Roadmap](ROADMAP.md)
 - [Catálogo](catalog/products.json)

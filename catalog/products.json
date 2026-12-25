@@ -7,5 +7,6 @@
   {"id":"assistcontrol","name":"AssistControl","owner":"Claude","type":"desktop","priceCents":29990,"status":"planned","demoUrl":null},
   {"id":"fiadocontrol","name":"FiadoControl","owner":"Claude","type":"desktop","priceCents":12990,"status":"planned","demoUrl":null},
   {"id":"locacontrol","name":"LocaControl","owner":"Claude","type":"desktop","priceCents":null,"status":"existing","demoUrl":null},
-  {"id":"autooffice","name":"AutoOffice","owner":"Claude","type":"service","priceCents":null,"status":"planned","demoUrl":null}
+  {"id":"autooffice","name":"AutoOffice","owner":"Claude","type":"service","priceCents":null,"status":"planned","demoUrl":null},
+  {"id":"landing-pages","name":"Landing Pages","owner":"Flocos","type":"site","priceCents":14990,"maintenanceCents":3900,"status":"mvp","demoUrl":null,"plans":[{"name":"Básica","priceCents":14990,"maxSections":3,"revisions":1},{"name":"Intermediária","priceCents":24990,"maxSections":5,"revisions":2},{"name":"Profissional","priceCents":39990,"maxSections":8,"revisions":3}]}
 ]
