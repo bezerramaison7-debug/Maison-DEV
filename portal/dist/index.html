@@ -10,21 +10,36 @@
 <div class="links"><a href="#projetos">Projetos</a><a href="#processo">Como funciona</a><a href="#duvidas">Dúvidas</a></div>
 <button data-id="custom">Solicitar projeto <span>↗</span></button>
 </nav></header>
-<main>
+<main><div class="categories" role="navigation" aria-label="Tipos de solução">
+<a href="#landing-pages">Landing pages</a><a href="#vendas">Cardápios e catálogos</a><a href="#sites">Sites para empresas</a><a href="#desktop">Programas para Windows</a><a href="#sob-medida">Sob medida</a></div>
 <section class="hero"><div class="wrap split">
 <div class="pitch"><small>Soluções para pequenos negócios</small>
 <h1>Seu negócio,<br>a um clique<br>do cliente.</h1>
 <p>Receba pedidos pelo WhatsApp com um site próprio ou prepare orçamentos em PDF no seu computador.</p>
-<a class="cta" href="#projetos">Conhecer os projetos <span>↓</span></a>
+<a class="cta" href="#projetos">Explorar soluções <span>↓</span></a>
 </div>
 <div class="art" aria-hidden="true">
 <div class="browser"><div class="dots">● ● ●</div><div class="lume">LUME <i>COLEÇÃO　 SOBRE　 ♡</i></div><div class="cover">Verão<br>brasileiro.<b>Ver coleção →</b></div></div>
 <div class="phone"><div class="notch"></div><strong>MenuFácil</strong><div class="food"></div><strong>Duplo cheddar</strong><div class="line">Pão brioche, carne e cheddar</div><div class="add">Adicionar à sacola　 +</div></div>
 <svg class="spark" viewBox="0 0 100 100"><path fill="currentColor" d="M50 0Q55 45 100 50Q55 55 50 100Q45 55 0 50Q45 45 50 0"/></svg>
 </div></div></section>
-<section class="wrap block" id="projetos"><small>Portfólio</small><h2>Escolha seu projeto</h2>
+<section class="wrap block" id="projetos"><small>Portfólio</small><h2>O que você precisa?</h2>
 <p>Explore os exemplos com dados fictícios. Os pedidos nas demonstrações são simulados.</p>
-<div id="list"></div>
+<section id="landing-pages" class="panel">
+<div><small>Landing pages</small><h3>Um link para divulgar seu negócio</h3>
+<p>Escolha entre 15 modelos, teste sua marca e compare os três planos. Ideal para a bio do Instagram, anúncios e cartões com QR Code.</p>
+<strong data-price="landing-pages"></strong>
+<div class="actions"><a href="https://maison-landing-pages.bezerramaison7.chatgpt.site/galeria.html">Ver 15 modelos →</a><a href="https://maison-landing-pages.bezerramaison7.chatgpt.site/">Comparar planos</a><button data-id="landing-pages">Solicitar landing page</button></div></div>
+<div class="samples"><a href="https://maison-landing-pages.bezerramaison7.chatgpt.site/galeria.html?modelo=padaria"><img src="padaria.webp" alt="">Padaria ↗</a><a href="https://maison-landing-pages.bezerramaison7.chatgpt.site/galeria.html?modelo=floricultura"><img src="floricultura.webp" alt="">Floricultura ↗</a></div></section>
+<section class="group" id="vendas"><small>Vender pelo WhatsApp</small><h2>Cardápios e catálogos</h2>
+<div class="pair"><article id="menufacil"><img loading="lazy" src="menu.webp" alt=""><h3>MenuFácil</h3><p>Mostre até 20 itens do cardápio. O cliente monta o pedido e revisa os detalhes antes de enviar pelo WhatsApp.</p><strong data-price="menufacil"></strong>
+<div class="actions"><a href="https://menufacil-maison-dev.bezerramaison7.chatgpt.site" target="_blank" rel="noopener noreferrer">Ver demo ↗</a><button data-id="menufacil" aria-label="Solicitar MenuFácil">Solicitar</button></div></article><article id="vitrinezap"><img loading="lazy" src="moda.webp" alt=""><h3>VitrineZap</h3><p>Organize peças por foto, cor e tamanho. O cliente prepara o pedido e combina a compra com a loja.</p><strong data-price="vitrinezap"></strong>
+<div class="actions"><a href="https://vitrinezap-maison-dev.bezerramaison7.chatgpt.site" target="_blank" rel="noopener noreferrer">Ver demo ↗</a><button data-id="vitrinezap" aria-label="Solicitar VitrineZap">Solicitar</button></div></article></div></section>
+<section class="group" id="sites"><small>Apresentar serviços</small><h2>Sites para empresas</h2><div class="pair"><article id="site-express"><img loading="lazy" src="auto.webp" alt=""><h3>Site Express</h3><p>Apresente seus serviços e receba pedidos de orçamento. Veja exemplos para estética automotiva, unhas e assistência técnica.</p><strong data-price="site-express"></strong>
+<div class="actions"><a href="https://site-express-maison-dev.bezerramaison7.chatgpt.site" target="_blank" rel="noopener noreferrer">Ver demo ↗</a><button data-id="site-express" aria-label="Solicitar Site Express">Solicitar</button></div></article><article id="barber-studio"><img loading="lazy" src="barbearia.webp" alt=""><h3>Barber Studio</h3><p>Mostre os cortes, valores, endereço e horários da barbearia. Direcione o cliente para combinar o atendimento.</p><strong data-price="barber-studio"></strong>
+<div class="actions"><button data-id="barber-studio" aria-label="Solicitar Barber Studio">Solicitar</button></div></article></div></section>
+<section class="group" id="desktop"><small>Aplicativos de desktop</small><h2>Programas para Windows</h2>
+<p>Instale no computador da empresa para organizar o trabalho do dia a dia.</p>
 <article id="orcafacil" class="software">
 <div><small>Programa para Windows</small><h3>OrçaFácil</h3>
 <p>Cadastre seus serviços, calcule descontos e gere um PDF com a sua marca. Consulte o histórico mesmo sem internet, em um computador.</p>
@@ -38,7 +53,15 @@
 <p id="caption" aria-live="polite">Confira os itens e descontos antes de gerar o PDF.</p>
 <a id="expand" href="editor.webp" target="_blank" rel="noopener">Ampliar tela ↗</a>
 </div></article>
-
+<article id="locacontrol" class="panel"><div><small>Projeto piloto</small><h3>LocaControl</h3>
+<p>Acompanhe as locações de equipamentos, os prazos e as devoluções. Converse com a equipe sobre a implantação na sua empresa.</p>
+<strong data-price="locacontrol"></strong><div class="actions"><button data-id="locacontrol">Consultar piloto</button></div></div>
+<img src="marcenaria.webp" alt="Ferramentas em uma bancada de trabalho"></article>
+<details><summary>Outros programas em desenvolvimento</summary>O AssistControl está em avaliação para organizar ordens de serviço de assistências técnicas. O FiadoControl está em planejamento para acompanhar vendas a prazo. Você pode descrever sua necessidade na seção abaixo.</details>
+</section>
+<section class="group" id="sob-medida"><small>Projetos personalizados</small><h2>Uma solução sob medida</h2>
+<p>Precisa automatizar uma planilha, gerar relatórios ou organizar um processo específico? Conte como trabalha hoje para avaliarmos o escopo e o custo.</p>
+<button data-id="custom">Descrever minha necessidade →</button></section>
 </section>
 <section id="processo"><div class="wrap block"><small>Como funciona</small><h2>Da ideia à entrega</h2>
 <div class="steps"><div><b>Escolha o modelo</b><p>Veja as demonstrações ou descreva uma ideia própria no formulário.</p></div><div><b>Revise a proposta</b><p>Combinamos escopo, preço e prazo antes de começar. Você fornece textos, fotos e marca.</p></div><div><b>Aprove a entrega</b><p>Confira a prévia do site ou teste o programa no Windows. Combinamos a entrega após sua aprovação.</p></div></div>
@@ -54,6 +77,7 @@
 <p id="notice">Simulação sem envio. Use dados fictícios.</p>
 <form>
 <label>Projeto<select id="product"></select></label>
+<label id="tierField" hidden>Plano da landing page<select id="tier"></select></label>
 <label>Nome do negócio<input id="business" maxlength="80" required pattern=".*\S.*" placeholder="Ex. Padaria Primavera"></label>
 <label>O que você precisa?<textarea id="brief" maxlength="800" required placeholder="Ex. Um cardápio para 15 produtos com retirada no balcão."></textarea></label>
 <label id="optional"><input type="checkbox" id="support"> Incluir manutenção opcional</label>

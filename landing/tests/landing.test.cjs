@@ -75,9 +75,9 @@ test('Metadados de compartilhamento e SEO do modelo profissional',()=>{
   assert.ok(doc.includes('rel="canonical"'))
   assert.ok(doc.includes('name="description"'))
 })
-test('Ação de contato limitada ao Instagram da marca e sem envio automático',()=>{
+test('Ação de contato limitada ao portal e Instagram da marca e sem envio automático',()=>{
   for (const file of htmlFiles) for(const [,link] of read(file).matchAll(/<a [^>]*href="(https:\/\/[^"]+)"/g)){
-    assert.equal(link,'https://www.instagram.com/maisondev.br/')
+    assert.ok(['https://www.instagram.com/maisondev.br/','https://maison-dev.bezerramaison7.chatgpt.site/#projetos'].includes(link))
   }
   assert.doesNotMatch(read('app.js'),/\b(?:XMLHttpRequest|fetch|sendBeacon|localStorage)\b/)
   assert.ok(read('app.js').includes('[SIMULAÇÃO]'))
