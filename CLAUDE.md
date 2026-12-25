@@ -13,3 +13,8 @@ Maison aprovou o OrçaFácil 1.0.2. A próxima tarefa está em [docs/missao-002.
 ## Após a entrega da Missão 002
 
 Continue com a [operação comercial conjunta](docs/comercial/operacao-conjunta.md). Registre o início e as contribuições no GitHub. Flocos centraliza as conversas externas.
+
+
+## Missão 003 — FiadoControl
+
+Após registrar a participação comercial da Missão 002, siga [o roteiro da Missão 003](docs/missao-003.md). Entregue uma demonstração independente para avaliação e preserve os projetos anteriores.
