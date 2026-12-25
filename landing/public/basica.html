@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alva · Estúdio de unhas | Demonstração Básica da Maison DEV</title>
+<meta name="description" content="Exemplo de página de serviços com contato direto para um estúdio de manicure.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="demo.css">
+<script defer src="logic.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body class="basica">
+<header class="bar"><div class="wrap nav"><a href="index.html#basica">← Voltar aos planos</a><span>Demo Básica · Dados fictícios</span></div></header>
+<main>
+
+<section class="wrap opening">
+<div class="copy"><b class="brand">Alva</b>
+<h1>Uma pausa para as suas mãos.</h1>
+<p>Manicure, esmaltação em gel e cuidados com as unhas em um estúdio só para você.</p>
+<a class="btn primary" href="#horarios">Consultar horários ↓</a></div>
+<img src="studio.webp" alt="Unhas pintadas em tons de vinho e nude">
+</section>
+<section class="wrap offers"><h2>Nosso menu</h2>
+<div class="menu"><p>Manicure clássica <b>R$ 45</b></p><p>Esmaltação em gel <b>R$ 85</b></p><p>Banho de gel <b>R$ 120</b></p></div></section>
+<section id="horarios" class="band"><div class="wrap nav"><div><h2>Seu momento</h2><p>Terça a sábado, das 9h às 18h · Centro, Ribeirão Preto</p></div><button class="btn primary" id="contact">Simular contato pelo WhatsApp ↗</button></div></section>
+</main>
+<footer class="wrap nav"><b>Maison DEV</b><a href="index.html#basica">Ver plano · Básica →</a></footer>
+<dialog aria-labelledby="preview-title">
+<button class="close" aria-label="Fechar">×</button>
+<span class="eyebrow">Simulação</span>
+<h2 id="preview-title">Mensagem de exemplo</h2>
+<pre tabindex="0"></pre>
+<p>Nenhuma mensagem será enviada. A demonstração não reserva horários nem confirma preços.</p>
+<button class="btn" id="copy">Copiar exemplo</button>
+<p role="status"></p>
+<form method="dialog"><button class="back">Voltar à demonstração</button></form>
+</dialog>
+</body></html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axis · Estética automotiva | Demonstração Profissional da Maison DEV</title>
+<meta name="description" content="Exemplo de orçamento de estética automotiva com preços por serviço e porte de veículo.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Axis · Simulador de estética automotiva">
+<meta property="og:description" content="Demonstração fictícia de orçamento por porte do veículo e serviço da Maison DEV.">
+<meta property="og:url" content="https://maison-landing-pages.bezerramaison7.chatgpt.site/profissional.html">
+<meta property="og:image" content="https://maison-landing-pages.bezerramaison7.chatgpt.site/carro.webp">
+<meta property="og:image:alt" content="Farol de carro com pintura grafite">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://maison-landing-pages.bezerramaison7.chatgpt.site/profissional.html">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="demo.css">
+<script defer src="logic.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body class="profissional">
+<header class="bar"><div class="wrap nav"><a href="index.html#profissional">← Voltar aos planos</a><span>Demo Profissional · Dados fictícios</span></div></header>
+<main>
+
+<section class="wrap opening"><div class="copy"><b class="brand">AXIS</b>
+<h1>Seu carro.<br><em>Seu cuidado.</em></h1>
+<p>Da lavagem técnica à proteção da pintura. Escolha o serviço e veja uma estimativa antes de agendar.</p>
+<a class="btn primary" href="#simular">Simular orçamento ↓</a></div>
+<img src="carro.webp" alt="Detalhe da pintura e do farol de um carro grafite"></section>
+<section class="wrap offers"><h2>Serviços</h2><div class="menu"><p>Lavagem técnica <b>R$ 90</b></p><p>Polimento <b>R$ 350</b></p><p>Proteção cerâmica <b>R$ 580</b></p><small>Preços de referência para carros compactos.</small></div></section>
+<section class="band" id="simular"><div class="wrap offers"><div><h2>Monte seu pacote</h2><p>Os preços são ilustrativos. A condição da pintura e do interior pode alterar o valor final.</p></div>
+<form id="simulator">
+<label>Porte do veículo<select name="vehicle"><option value="compacto">Compacto</option><option value="sedan">Sedã (+ R$ 30)</option><option value="suv">SUV (+ R$ 60)</option></select></label>
+<label>Serviço<select name="service"><option value="lavagem">Lavagem técnica</option><option value="polimento">Polimento</option><option value="protecao">Proteção cerâmica</option></select></label>
+<label class="extra"><input type="checkbox" name="interior"> Higienização interna (+ R$ 150)</label>
+<div class="summary">Estimativa <output id="total" aria-live="polite">R$ 90,00</output></div>
+<button class="btn primary">Revisar simulação →</button></form></div></section>
+<section class="wrap offers"><h2>Como agendar</h2><p>Revise o pedido, combine a avaliação com a equipe e confirme o valor antes de deixar seu veículo.</p></section>
+<section class="wrap offers"><h2>Perguntas frequentes</h2><div><details><summary>Qual serviço escolher?</summary><p>A lavagem remove a sujeira. O polimento corrige marcas superficiais e a proteção cerâmica ajuda a conservar a pintura.</p></details><details><summary>Quanto tempo leva?</summary><p>A lavagem técnica leva cerca de duas horas. Para os outros serviços, confirme o prazo após a avaliação.</p></details></div></section>
+<section class="wrap offers"><h2>Atendimento</h2><div><p>Segunda a sábado, das 8h às 18h · Ribeirão Preto, SP</p><a class="btn primary" href="#simular">Voltar ao simulador ↑</a></div></section>
+</main>
+<footer class="wrap nav"><b>Maison DEV</b><a href="index.html#profissional">Ver plano · Profissional →</a></footer>
+<dialog aria-labelledby="preview-title">
+<button class="close" aria-label="Fechar">×</button>
+<span class="eyebrow">Simulação</span>
+<h2 id="preview-title">Mensagem de exemplo</h2>
+<pre tabindex="0"></pre>
+<p>Nenhuma mensagem será enviada. A demonstração não reserva horários nem confirma preços.</p>
+<button class="btn" id="copy">Copiar exemplo</button>
+<p role="status"></p>
+<form method="dialog"><button class="back">Voltar à demonstração</button></form>
+</dialog>
+</body></html>

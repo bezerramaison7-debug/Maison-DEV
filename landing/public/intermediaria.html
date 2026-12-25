@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sola · Consultoria de estilo | Demonstração Intermediária da Maison DEV</title>
+<meta name="description" content="Exemplo de página de consultoria com etapas, perguntas e formulário de interesse.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="demo.css">
+<script defer src="logic.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body class="intermediaria">
+<header class="bar"><div class="wrap nav"><a href="index.html#intermediaria">← Voltar aos planos</a><span>Demo Intermediária · Dados fictícios</span></div></header>
+<main>
+
+<section class="editorial"><div class="wrap"><b class="brand">S O L A</b>
+<h1>Vista o que<br>faz sentido.</h1>
+<p>Consultoria de estilo online para montar novas combinações com o que você já tem.</p>
+<a class="btn primary" href="#consulta">Quero uma consulta ↓</a></div></section>
+<section class="wrap offers"><h2>Como funciona</h2><div class="menu"><p>Conversa sobre sua rotina</p><p>Encontro online com as suas peças</p><p>Entrega de um guia de combinações</p></div></section>
+<section class="band"><div class="wrap nav"><div><h2>Sessão individual</h2><p>Uma hora de consultoria online e guia digital personalizado.</p></div><strong>R$ 180</strong></div></section>
+<section class="wrap offers"><h2>Antes da sessão</h2><div><details><summary>Preciso comprar roupas novas?</summary><p>Começamos pelas peças que você já usa e pelo que gostaria de aproveitar mais.</p></details><details><summary>Como me preparo?</summary><p>Separe cinco peças que você gosta e duas que tem dificuldade de combinar.</p></details></div></section>
+<section class="wrap offers" id="consulta"><div><h2>Vamos conversar?</h2><p>Indique o melhor período para uma sessão. Neste exemplo, use apenas dados fictícios.</p></div>
+<form id="consultation">
+<label>Qual é seu objetivo?<select name="occasion"><option>Renovar os looks do dia a dia</option><option>Montar uma mala de viagem</option><option>Escolher um look para evento</option></select></label>
+<label>Período preferido<select name="preference"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label>
+<label>Detalhes opcionais<textarea name="notes" rows="3" maxlength="280" placeholder="Ex. Uma viagem de cinco dias no verão"></textarea></label>
+<button class="btn primary">Simular solicitação →</button></form></section>
+</main>
+<footer class="wrap nav"><b>Maison DEV</b><a href="index.html#intermediaria">Ver plano · Intermediária →</a></footer>
+<dialog aria-labelledby="preview-title">
+<button class="close" aria-label="Fechar">×</button>
+<span class="eyebrow">Simulação</span>
+<h2 id="preview-title">Mensagem de exemplo</h2>
+<pre tabindex="0"></pre>
+<p>Nenhuma mensagem será enviada. A demonstração não reserva horários nem confirma preços.</p>
+<button class="btn" id="copy">Copiar exemplo</button>
+<p role="status"></p>
+<form method="dialog"><button class="back">Voltar à demonstração</button></form>
+</dialog>
+</body></html>

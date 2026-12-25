@@ -1,44 +1,25 @@
 'use strict'
 const phone = '' // Apenas número comercial autorizado, com DDI e DDD.
 const live = /^55[1-9]\d{9,10}$/.test(phone)
-const models = {
-  menufacil:['menu','Cardápio digital com até 20 itens, um estilo, um WhatsApp e uma rodada de ajustes.','menufacil'],
-  vitrinezap:['moda','Catálogo para lojas de moda. Seus clientes escolhem as peças e preparam o pedido pelo WhatsApp.','vitrinezap'],
-  'site-express':['auto','Site de serviços com pedido de orçamento. Veja modelos de estética automotiva, unhas e assistência técnica.','site-express']
-}
 const money = cents => (cents/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})
 const $ = s => document.querySelector(s)
 const picker = $('#product'), modal = $('dialog'), form = $('form'), support = $('#support')
 const brief = $('#brief'), business = $('#business'), review = $('#review')
 const selected = () => catalog.find(p=>p.id===picker.value)
+const tier=$('#tier')
 for(const p of catalog){
-  if(p.id==='orcafacil'){
-    $('#desktopPrice').textContent='A partir de '+money(p.priceCents)
-    picker.add(new Option(p.name,p.id))
-    continue
-  }
-  if(!Object.hasOwn(models,p.id)) continue
-  const [image,desc,slug] = models[p.id]
-  const card = document.createElement('article')
-  card.id=p.id
-  card.innerHTML = '<img alt=""><h3></h3><p></p><div></div><div class="actions"><a target="_blank" rel="noopener noreferrer">Ver demo ↗</a><button>Solicitar</button></div>'
-  card.querySelector('img').src = image+'.webp'
-  card.querySelector('h3').textContent = p.name
-  card.querySelector('p').textContent = desc
-  card.querySelector('div').append('A partir de ')
-  const price = document.createElement('strong')
-  price.textContent = money(p.priceCents)
-  card.querySelector('div').append(price)
-  card.querySelector('a').href = 'https://'+slug+'-maison-dev.bezerramaison7.chatgpt.site'
-  card.querySelector('a').setAttribute('aria-label','Ver demo de '+p.name+' em nova aba')
-  card.querySelector('button').dataset.id = p.id
-  card.querySelector('button').setAttribute('aria-label','Solicitar '+p.name)
-  $('#list').append(card)
   picker.add(new Option(p.name,p.id))
+  const price=p.id==='orcafacil'?$('#desktopPrice'):document.querySelector('[data-price="'+p.id+'"]')
+  if(price)price.textContent=p.priceCents==null?'Valor sob consulta':'A partir de '+money(p.priceCents)
+  for(const t of p.plans||[])tier.add(new Option(t.name+' · '+money(t.priceCents),t.name))
 }
+tier.onchange=update
 picker.add(new Option('Projeto personalizado','custom'))
 if(live) $('#notice').textContent='Revise antes de abrir o WhatsApp. O envio é feito por você.'
 const examples={
+  'landing-pages':'Ex. Quero o modelo de padaria com meus produtos e horários.',
+  'barber-studio':'Ex. Quero divulgar os cortes da minha barbearia.',
+  locacontrol:'Ex. Preciso acompanhar as devoluções de ferramentas.',
   orcafacil:'Ex. Quero criar orçamentos de pintura no Windows 11.',
   menufacil:'Ex. Um cardápio para 15 produtos com retirada no balcão.',
   vitrinezap:'Ex. Uma loja com 12 peças e opções de tamanho.',
@@ -46,10 +27,13 @@ const examples={
 }
 function update(){
   const p=selected()
+  const plan=p?.plans?.[tier.selectedIndex]
+  $('#tierField').hidden=!plan
   $('#optional').hidden=!p?.maintenanceCents
   if(!p?.maintenanceCents) support.checked=false
   brief.placeholder=examples[picker.value] || 'Descreva seu projeto e como ele deve funcionar.'
-  $('#cost').textContent = !p ? 'Valor sob orçamento.' :
+  $('#cost').textContent = p?.priceCents==null ? 'Valor sob orçamento.' :
+    plan ? 'Plano '+plan.name+' · '+money(plan.priceCents)+' em pagamento único'+(support.checked?' + '+money(p.maintenanceCents)+'/mês de manutenção.':'.') :
     'Pagamento único a partir de '+money(p.priceCents)+(support.checked?' + '+money(p.maintenanceCents)+'/mês de manutenção.':'. Sem mensalidade.')
 }
 function edit(){
