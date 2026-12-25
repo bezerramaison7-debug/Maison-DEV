@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landing pages a partir de R$ 149,90 | Maison DEV</title>
+<meta name="description" content="Compare três modelos de página única para divulgar seu negócio, receber solicitações ou simular orçamentos. Veja as demonstrações e peça uma proposta à Maison DEV.">
+<link rel="stylesheet" href="base.css">
+<script defer src="logic.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body class="home">
+<header class="top"><div class="wrap nav">
+<a class="logo" href="index.html"><svg viewBox="0 0 44 36" aria-hidden="true"><path fill="currentColor" d="M0 32V4h8l14 16L36 4h8v28h-9V17L22 32 9 17v15z"/></svg>Maison<span>DEV</span></a>
+<nav><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a><a class="btn" href="https://www.instagram.com/maisondev.br/" target="_blank" rel="noopener noreferrer">Falar no Instagram ↗</a></nav>
+</div></header>
+<main>
+<section class="wrap" id="planos">
+<div class="intro">
+<span class="eyebrow">Landing pages</span>
+<h1>Uma página para <em>o seu negócio.</em></h1>
+<p>Compare os planos e teste os exemplos. Você escolhe o estilo e a gente adapta a página à sua marca.</p>
+</div>
+<div class="cards">
+<article id="basica">
+<a class="poster rose" href="basica.html" aria-label="Ver demonstração da Básica, estúdio de unhas">
+<span class="wordmark">Alva</span><span class="sector">ESTÚDIO DE UNHAS</span><span class="demo">Ver demo ↗</span>
+</a>
+<div class="content"><h2>Básica</h2>
+<p>Apresente sua oferta e leve o cliente direto para a conversa.</p>
+<div class="price">R$ 149,90 <small>pagamento único</small></div>
+<ul><li>Até 3 seções</li><li>Botão de contato direto</li><li>1 rodada de ajustes</li></ul>
+<button class="btn" data-plan="basica">Escolher Básica <span>→</span></button></div>
+</article>
+<article id="intermediaria">
+<a class="poster amber" href="intermediaria.html" aria-label="Ver demonstração da Intermediária, consultoria de estilo">
+<span class="wordmark">S O L A</span><span class="sector">CONSULTORIA DE ESTILO</span><span class="demo">Ver demo ↗</span>
+</a>
+<div class="content"><h2>Intermediária</h2>
+<p>Receba o pedido com as informações que precisa para atender.</p>
+<div class="price">R$ 249,90 <small>pagamento único</small></div>
+<ul><li>Até 5 seções</li><li>Contato e formulário personalizado</li><li>2 rodadas de ajustes</li></ul>
+<button class="btn" data-plan="intermediaria">Escolher Intermediária <span>→</span></button></div>
+</article>
+<article id="profissional">
+<a class="poster lime" href="profissional.html" aria-label="Ver demonstração da Profissional, estética automotiva">
+<span class="wordmark">AXIS</span><span class="sector">ESTÉTICA AUTOMOTIVA</span><span class="demo">Ver demo ↗</span>
+</a>
+<div class="content"><h2>Profissional</h2>
+<p>Mostre uma estimativa de preço antes do primeiro contato.</p>
+<div class="price">R$ 399,90 <small>pagamento único</small></div>
+<ul><li>Até 8 seções e 3 rodadas de ajustes</li><li>Formulário e simulador de orçamento</li><li>SEO e prévia para redes sociais</li></ul>
+<button class="btn" data-plan="profissional">Escolher Profissional <span>→</span></button></div>
+</article>
+</div>
+<p class="common">Todos os planos incluem versão para celular e computador. Os negócios das demonstrações são fictícios.</p>
+</section>
+<section class="wrap faq" id="duvidas">
+<div><span class="eyebrow">Dúvidas</span><h2>Antes de escolher</h2></div>
+<div>
+<details><summary>O que é uma seção?</summary><p>É um bloco da página com uma função, como apresentar seus serviços, mostrar preços ou receber solicitações. Todos os planos dão direito a uma página única.</p></details>
+<details><summary>Posso usar um modelo em outro ramo?</summary><p>Sim. Por exemplo, a estrutura do estúdio de unhas pode divulgar uma oficina. Você fornece a marca, os serviços e as imagens autorizadas. Combinamos a adaptação e o prazo antes de começar.</p></details>
+<details><summary>Há algum custo mensal?</summary><p>A criação tem pagamento único. Podemos usar um subdomínio gratuito conforme as condições da hospedagem. Domínio próprio e serviços externos ficam por conta do cliente após aprovação. A manutenção opcional custa R$ 39 por mês e cobre até duas alterações simples mensais.</p></details>
+<details><summary>Como funcionam os pedidos?</summary><p>O botão abre o canal combinado. Quando há formulário, o cliente revisa e envia a mensagem. Nos exemplos, você pode simular esse fluxo com dados fictícios. Nenhuma mensagem é enviada automaticamente.</p></details>
+<details><summary>O que está incluído no simulador?</summary><p>Definimos as opções e as regras de preço antes de fechar a proposta. O visitante recebe uma estimativa. Você confirma o valor final. Integrações, pagamentos e sistemas de gestão exigem avaliação à parte.</p></details>
+</div>
+</section>
+</main>
+<footer class="wrap nav"><b>Maison DEV</b><a href="#planos">Voltar aos planos ↑</a></footer>
+<dialog aria-labelledby="requestTitle" id="request">
+<button type="button" class="close" aria-label="Fechar">×</button>
+<span class="eyebrow">Maison DEV</span><h2 id="requestTitle">Pedir uma proposta</h2>
+<form id="brief">
+<label>Plano<select name="plan"><option value="basica">Básica</option><option value="intermediaria">Intermediária</option><option value="profissional">Profissional</option></select></label>
+<p class="value" aria-live="polite"></p>
+<label>Qual é o seu ramo?<input required pattern=".*\S.*" name="business" maxlength="65" placeholder="Ex. Loja de roupas"></label>
+<label>Objetivo da página<textarea name="objective" rows="3" required maxlength="450" placeholder="Ex. Quero receber pedidos de peças por tamanho."></textarea></label>
+<button class="btn">Revisar mensagem →</button>
+</form>
+<div hidden id="review">
+<pre tabindex="0"></pre>
+<p>Copie a mensagem, abra o perfil da Maison DEV e cole a solicitação no Direct. Você decide quando enviar.</p>
+<button class="btn" id="copy">Copiar mensagem</button>
+<p role="status"></p>
+<a class="btn outline" href="https://www.instagram.com/maisondev.br/" target="_blank" rel="noopener noreferrer">Abrir Instagram ↗</a>
+<button class="back" id="edit">Editar pedido</button>
+</div>
+</dialog>
+</body></html>
