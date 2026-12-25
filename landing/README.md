@@ -4,9 +4,11 @@ Comparação de três páginas de campanha. As imagens de demonstração são da
 
 | Plano | Criação à vista | Escopo | Exemplo |
 | --- | ---: | --- | --- |
-| Básica | R$ 149,90 | Até 3 seções, botão de contato e 1 rodada de ajustes | Estúdio de unhas Alva |
-| Intermediária | R$ 249,90 | Até 5 seções, formulário e 2 rodadas de ajustes | Consultoria de estilo Sola |
-| Profissional | R$ 399,90 | Até 8 seções, formulário, simulador, SEO, prévia social e 3 rodadas de ajustes | Estética automotiva Axis |
+| Básica | R$ 59,90 | Modelo pronto, até 3 seções, WhatsApp e 1 rodada de ajustes | Estúdio de unhas Alva |
+| Intermediária | R$ 119,90 | Até 5 seções, formulário e 2 rodadas de ajustes | Consultoria de estilo Sola |
+| Profissional | R$ 219,90 | Até 8 seções, formulário, simulador, SEO, prévia social e 3 rodadas de ajustes | Estética automotiva Axis |
+
+Na Básica, o cliente fornece textos, uma foto autorizada, horários e número de WhatsApp. Adaptamos cores e conteúdo. A revisão inclui ajustes em textos, foto e cores. Um layout novo é orçado à parte.
 
 O visitante seleciona o plano, informa o ramo e o objetivo da página, revisa a solicitação, copia o texto e abre o perfil @maisondev.br para colar e enviar manualmente no Direct. Nenhum dado é persistido, transmitido ou enviado automaticamente pela aplicação. O texto copiado fica na área de transferência do dispositivo. Os exemplos simulam o contato e não reservam horários.
 

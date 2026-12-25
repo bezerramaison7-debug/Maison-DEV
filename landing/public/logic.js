@@ -1,14 +1,14 @@
 'use strict'
 const plans = Object.freeze({
-  basica:['Básica',14990,3,1],
-  intermediaria:['Intermediária',24990,5,2],
-  profissional:['Profissional',39990,8,3]
+  basica:['Básica',5990,3,1],
+  intermediaria:['Intermediária',11990,5,2],
+  profissional:['Profissional',21990,8,3]
 })
 const currency = cents=> (cents/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})
 function planDetails(id){
   if(!Object.hasOwn(plans,id))throw new Error('Plano inválido')
   const [,price,sections,revisions]=plans[id]
-  return currency(price)+' em pagamento único • até '+sections+' seções • '+revisions+(revisions===1?' rodada de ajustes':' rodadas de ajustes')
+  return currency(price)+' em pagamento único • até '+sections+' seções • '+revisions+(revisions===1?' rodada de ajustes':' rodadas de ajustes') + (id==='basica'?' • modelo pronto com textos e foto do cliente e botão para WhatsApp':'')
 }
 function proposal(id,business,objective){
   if(!business.trim()||!objective.trim())throw new Error('Preencha seu ramo e seu objetivo')

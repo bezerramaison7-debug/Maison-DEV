@@ -7,9 +7,9 @@ const read = name => fs.readFileSync(path.resolve(__dirname,'../public',name),'u
 const catalog = read('index.html')
 const htmlFiles = ['index.html','basica.html','intermediaria.html','profissional.html']
 for (const [id,name,cents,limit,rounds] of [
-  ['basica','Básica',14990,3,1],
-  ['intermediaria','Intermediária',24990,5,2],
-  ['profissional','Profissional',39990,8,3]
+  ['basica','Básica',5990,3,1],
+  ['intermediaria','Intermediária',11990,5,2],
+  ['profissional','Profissional',21990,8,3]
 ]){
   test(name+' corresponde à oferta e à página de exemplo',()=>{
     assert.deepEqual(plans[id],[name,cents,limit,rounds])
@@ -25,11 +25,11 @@ for (const [id,name,cents,limit,rounds] of [
     assert.ok((demo.match(/<section\b/g)||[]).length<=limit)
   })
 }
-test('Formatação em reais',()=>assert.match(currency(14990),/^R\$\s149,90$/))
+test('Formatação em reais',()=>assert.match(currency(5990),/^R\$\s59,90$/))
 test('Mensagem inclui plano selecionado e valores normalizados',()=>{
   const text=proposal('profissional','  Oficina & Cia  ','  Estimativa online  ')
   assert.ok(text.includes('Profissional'))
-  assert.ok(text.includes(currency(39990)))
+  assert.ok(text.includes(currency(21990)))
   assert.ok(text.includes('Ramo: Oficina & Cia\nObjetivo: Estimativa online'))
 })
 test('Bloqueia dados vazios e plano inválido',()=>{
@@ -81,4 +81,11 @@ test('Ação de contato limitada ao Instagram da marca e sem envio automático',
   }
   assert.doesNotMatch(read('app.js'),/\b(?:XMLHttpRequest|fetch|sendBeacon|localStorage)\b/)
   assert.ok(read('app.js').includes('[SIMULAÇÃO]'))
+})
+test('Preço inicial e escopo da Básica na proposta',()=>{
+  assert.ok(catalog.includes('<title>Landing pages a partir de R$ 59,90'))
+  const message=proposal('basica','Padaria','Receber encomendas')
+  assert.ok(message.includes(currency(5990)))
+  assert.match(message,/modelo pronto.*WhatsApp/)
+  assert.doesNotMatch(planDetails('intermediaria'),/modelo pronto/)
 })
