@@ -53,6 +53,13 @@ if(form){
       business.focus()
     }
   })
+  const selected=localizar(new URLSearchParams(location.search).get("modelo"))
+  if(selected){
+    document.querySelector("[data-plan=basica]").click()
+    business.value=selected.ramo
+    objective.value="Quero adaptar o modelo "+selected.marca+" ao meu negócio."
+    objective.focus()
+  }
   form.onsubmit=e=>{
     e.preventDefault()
     if(!objective.value.trim()){objective.setCustomValidity('Descreva o objetivo.');objective.reportValidity();return}

@@ -30,3 +30,11 @@ A partir desta pasta, rode `python3 -m http.server 8080 --directory public` e ab
 5. Para uma implantação real, adapte o escopo, textos, imagens autorizadas, canal de contato e valores aprovados. As demonstrações usam noindex para evitar divulgar empresas fictícias em buscas. Ao publicar a cópia de um cliente, configure seu domínio no canonical e no Open Graph, confira a prévia social, remova noindex e substitua as ações simuladas. A exibição de metadados externos depende do acesso público à página e aos arquivos. Sem promessa de posicionamento em buscas.
 
 A criação é paga uma única vez. A manutenção opcional de R$ 39/mês cobre até duas alterações simples. Domínio próprio e serviços externos dependem de aprovação e são pagos pelo cliente. Não há contratação de infraestrutura por este código.
+
+## Galeria de modelos
+
+Abra galeria.html para filtrar os 15 exemplos da Básica por área. Cada endereço usa um identificador estável, como galeria.html?modelo=padaria. Um identificador desconhecido volta à galeria. Os preços das vitrines são fictícios. As imagens de fotos/ são ilustrações geradas por IA.
+
+Para uma demonstração rápida, abra Testar minha marca, escolha nome, cor e foto horizontal de até 5 MB. A simulação é local e os ajustes se perdem ao sair. Pedir proposta abre o formulário da Maison com o segmento e a referência original, sem anexos. O envio pelo Direct é manual.
+
+Para reaproveitar o modelo em produção, altere os dados em modelos.js e troque a imagem WebP correspondente ao identificador. Revise conteúdo, preços, horários e destino de contato com o cliente. Separe a página contratada dos controles de demonstração, mantendo a personalização fora da URL. Verifique a versão móvel e o atendimento real antes de divulgar.

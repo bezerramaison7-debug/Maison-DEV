@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Modelos por segmento | Maison DEV</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="galeria.css">
+<script defer src="modelos.js"></script>
+<script defer src="galeria.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap nav"><a class="logo" href="index.html">Maison<span>DEV</span></a><a class="btn outline" href="index.html#planos">Comparar planos</a></div></header>
+<main class="wrap">
+<noscript>Ative o JavaScript para visualizar os modelos.</noscript>
+<div id="library">
+<div class="intro"><span class="eyebrow">15 modelos para pequenos negócios</span>
+<h1>Veja sua marca <em>na página.</em></h1>
+<p>Escolha um ramo e experimente seu nome, cor e foto. Todos os modelos cabem na Básica de R$ 59,90 em pagamento único.</p></div>
+<div id="filters" aria-label="Filtrar por segmento" role="group"></div>
+<p id="count" role="status"></p>
+<div id="grid"></div>
+</div>
+<div id="example" hidden>
+<div class="row"><a href="galeria.html">← Todos os modelos</a><strong>Exemplo fictício</strong></div>
+<details id="adjust"><summary>Testar minha marca</summary>
+<p>Apenas nesta tela. A foto e os ajustes não são enviados nem salvos.</p>
+<div class="fields">
+<label>Nome do negócio<input id="brand" maxlength="40" autocomplete="off"></label>
+<label>Cor de destaque<input type="color" id="color"></label>
+<label>Foto horizontal até 5 MB<input type="file" id="photo" accept="image/png,image/jpeg,image/webp"></label>
+<button class="btn outline" id="reset">Restaurar</button>
+</div><span role="alert" id="error"></span>
+</details>
+<div id="sample">
+<section class="hero">
+<div><span id="sector"></span><h1 id="name"></h1><h2 id="headline"></h2><p id="about"></p><a href="#offers" id="jump">Ver opções ↓</a></div>
+<img id="picture" alt="">
+</section>
+<section id="offers"><h2 id="label"></h2><div id="items"></div></section>
+<section class="row hours"><div><b>Atendimento</b><br><span id="hours"></span></div><button class="btn" id="simulate">Simular WhatsApp ↗</button></section>
+</div>
+<div class="row end"><div><b>Gostou deste modelo?</b><br>Básica · R$ 59,90 à vista</div><a class="btn" id="choose">Pedir proposta →</a></div>
+</div>
+</main>
+<footer class="wrap nav">Maison DEV · Negócios e preços dos exemplos são fictícios.</footer>
+<dialog aria-labelledby="heading"><button class="close" aria-label="Fechar">×</button><h2 id="heading">Prévia do contato</h2><pre></pre><p>Simulação. Nenhuma mensagem foi enviada ou reserva realizada.</p><button class="btn" id="done">Voltar ao modelo</button></dialog>
+</body></html>
